@@ -7,14 +7,13 @@ A Python project to classify emails as spam or ham using Naïve Bayes and TF-IDF
 - Train your own spam/ham classifier using a public dataset
 - Streamlit web UI:
   - Paste email text to check for spam
-  - Fetch and classify your last 5 Gmail emails (Inbox or Spam folder)
 - Uses Gmail App Password for secure access (no need to store your main password)
 
 ## Setup
 
 1. **Clone the repository:**
   ```bash
-  git clone https://github.com/yourusername/spam-email-detector.git
+  git clone https://github.com/Ithnoobs/spam_email_detector
   cd spam-email-detector
   ```
 
@@ -24,6 +23,7 @@ A Python project to classify emails as spam or ham using Naïve Bayes and TF-IDF
   ```
 
 3. **Download the dataset:**
+  - Create `datasets/` folder in root.
   - Place `spam_ham_dataset.csv` from [Kaggle Dataset 1](https://www.kaggle.com/datasets/venky73/spam-mails-dataset) into the `datasets/` folder.
 
 4. **Train the model:**
