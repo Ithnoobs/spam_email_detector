@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Dataset (do not commit large or private data)
+datasets/spam_ham_dataset.csv
+
+# Model files (optional, remove if you want to share trained models)
+model/*.pkl
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
